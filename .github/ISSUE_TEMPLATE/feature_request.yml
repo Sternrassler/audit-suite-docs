@@ -1,0 +1,16 @@
+name: Feature Request
+description: Konkreten Anwendungsfall für Server-Admins vorschlagen
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches konkrete Server-/Audit-Problem soll gelöst werden?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Gewünschte Lösung
+    validations:
+      required: true

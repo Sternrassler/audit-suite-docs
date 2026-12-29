@@ -1,0 +1,10 @@
+site_name: Audit Suite Documentation
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Configuration: configuration.md
+  - Error Codes: error-codes.md
+  - Support Policy: support-policy.md
+strict: true

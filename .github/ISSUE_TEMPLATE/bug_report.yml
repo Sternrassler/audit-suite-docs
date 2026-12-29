@@ -1,0 +1,25 @@
+name: Bug Report
+description: Reproduzierbaren Fehler mit Pflicht-Debug-Dump melden
+labels: ["bug"]
+body:
+  - type: input
+    id: debug_dump
+    attributes:
+      label: "/audit debug Dump (Pflicht)"
+      description: "Link (z. B. mclo.gs) oder vollständiger Output von `/audit debug`"
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zur Reproduktion
+      description: Exakte Abfolge, um das Verhalten auf Paper oder Folia nachzustellen
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwartetes vs. tatsächliches Verhalten
+    validations:
+      required: true
