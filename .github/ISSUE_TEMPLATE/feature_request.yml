@@ -1,16 +1,16 @@
 name: Feature Request
-description: Konkreten Anwendungsfall für Server-Admins vorschlagen
+description: Suggest a concrete use case for server admins
 labels: ["enhancement"]
 body:
   - type: textarea
     id: problem
     attributes:
-      label: Welches konkrete Server-/Audit-Problem soll gelöst werden?
+      label: What specific server or audit problem should be solved?
     validations:
       required: true
   - type: textarea
     id: solution
     attributes:
-      label: Gewünschte Lösung
+      label: Proposed Solution
     validations:
       required: true
