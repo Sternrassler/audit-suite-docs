@@ -1,7 +1,6 @@
-# Fehlercode-Referenz
+# Error Codes
 
-Jede bekannte Fehlkonfiguration oder Laufzeitstörung loggt einen deterministischen Code:
-
-- **`[ERR-CFG-01]`** — Ungültige YAML-Syntax oder fehlendes Pflichtfeld in `config.yml`.
-- **`[ERR-ENV-01]`** — Nicht unterstützte Server-Plattform (z. B. Hybrid-Fork statt offiziellem Paper/Folia).
-- **`[ERR-DB-01]`** — Datenbankverbindung fehlgeschlagen oder unzureichende Schreibrechte.
+| Code | Cause | Admin Action |
+|---|---|---|
+| `[ERR-SEC-01]` | Forged or mismatched `auditsuite:fp` HMAC-SHA256 signature on an item (`ANOMALY_FORGED_TAG`). | Inspect the item and player history; verify that all cluster nodes share the same `secrets.key` and `cluster-id`. |
+| `[ERR-DB-03]` | Database write failed; Circuit Breaker opened and events are spooling to the local 64 MB CRC32 WAL (`OBSERVE_DROP_OLDEST` if full). | Check database connectivity/credentials. Once the DB recovers, the WAL replays automatically. |
