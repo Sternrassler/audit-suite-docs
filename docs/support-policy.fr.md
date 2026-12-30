@@ -3,7 +3,7 @@
 ## Canaux de Support
 
 - **Édition Lite (Modrinth / Hangar) :** Support communautaire via [GitHub Issues](https://github.com/sternrassler/audit-suite-docs/issues) (au mieux, sans délai de réponse garanti).
-- **Édition Pro (BuiltByBit) :** Support direct pour les acheteurs vérifiés via **BuiltByBit Conversations** (délai de réponse cible : 24–48 heures les jours ouvrables).
+- **Édition Pro (BuiltByBit) :** Support direct pour les acheteurs vérifiés via **BuiltByBit Conversations** ou par e-mail à `audit-support@sternrassler.de` (délai de réponse cible : 24–48 heures les jours ouvrables).
 
 ## Périmètre du Support
 

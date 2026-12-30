@@ -3,7 +3,7 @@
 ## Каналы поддержки
 
 - **Lite-версия (Modrinth / Hangar):** Поддержка сообщества через [GitHub Issues](https://github.com/sternrassler/audit-suite-docs/issues) (по мере возможности, без гарантированного времени ответа).
-- **Pro-версия (BuiltByBit):** Прямая поддержка для подтверждённых покупателей через **BuiltByBit Conversations** (целевое время ответа: 24–48 часов в рабочие дни).
+- **Pro-версия (BuiltByBit):** Прямая поддержка для подтверждённых покупателей через **BuiltByBit Conversations** или по электронной почте `audit-support@sternrassler.de` (целевое время ответа: 24–48 часов в рабочие дни).
 
 ## Область поддержки
 
