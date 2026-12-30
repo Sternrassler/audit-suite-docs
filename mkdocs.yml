@@ -1,4 +1,5 @@
 site_name: Audit Suite Documentation
+site_url: https://sternrassler.github.io/audit-suite-docs/
 theme:
   name: material
 plugins:
