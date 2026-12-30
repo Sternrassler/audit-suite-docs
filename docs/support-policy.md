@@ -1,11 +1,13 @@
-# Support-Richtlinie
+# Support Policy
 
-## Unterstützte Umgebungen
+## Commands
 
-- Offizielle **PaperMC**- und **Folia**-Builds (aktuelle stabile Linie `26.x` sowie `1.21.x`).
-- Aktuelle Plugin-Version (veraltete Releases müssen vor Ticketeröffnung aktualisiert werden).
+- `/audit status` — Shows plugin version and active mode.
+- `/audit debug` — Outputs an allowlisted diagnostic summary. All secrets, database URIs, webhooks, and IP addresses are automatically redacted (`<REDACTED>` / `<REDACTED_IP>`).
 
-## Ausgeschlossen
+## Bug Reports
 
-- Mod-/Plugin-Hybrid-Forks (Mohist, Arclight, Banner, CatServer).
-- Tickets ohne vollständigen, unveränderten `/audit debug`-Dump.
+Every bug report **must** include:
+1. Server type and version (e.g. Paper `1.21.11` or Folia `26.3`)
+2. The anonymized output of `/audit debug`
+3. Relevant `[ERR-XX]` log lines

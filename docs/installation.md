@@ -1,12 +1,18 @@
 # Installation
 
-## Voraussetzungen
+## Requirements
 
-- Offizieller **Paper**- oder **Folia**-Server (1.21.x auf Java 21 oder 26.x auf Java 25)
-- Keine Hybrid-Server (Mohist, Arclight, Magma werden nicht unterstützt)
+- **Server:** Paper or Folia `1.21.11+` (forward-compatible up to `26.x`)
+- **Java:** Java 21 or newer
+- **Network:** None required (100% offline, zero `bStats` or phone-home)
 
-## Schritte
+## Steps
 
-1. `audit-suite-lite-<version>.jar` bzw. `audit-suite-pro-<version>.jar` in `plugins/` ablegen.
-2. Server starten, damit die Standardkonfiguration erzeugt wird.
-3. Empfohlen: In den ersten 48–72 Stunden im **Shadow-Mode** betreiben, bevor aktive Eingriffe freigeschaltet werden.
+1. Download `audit-suite-lite-<version>.jar` (or `audit-suite-pro-<version>.jar`).
+2. Place the JAR into your server's `plugins/` directory.
+3. Start the server once. Audit Suite generates:
+   - `plugins/AuditSuiteLite/config.yml` (or `AuditSuitePro/config.yml`)
+   - `secrets.key` (256-bit HMAC key — **never delete or share**; in a multi-server cluster, copy the identical `secrets.key` to all nodes)
+   - `state.meta` (monotonic time-lease file)
+   - Local H2 database (default) and `wal/` spool directory
+4. Verify with `/audit status` in the console.
