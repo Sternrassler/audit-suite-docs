@@ -1,25 +1,25 @@
 name: Bug Report
-description: Reproduzierbaren Fehler mit Pflicht-Debug-Dump melden
+description: Report a reproducible bug with a mandatory debug dump
 labels: ["bug"]
 body:
   - type: input
     id: debug_dump
     attributes:
-      label: "/audit debug Dump (Pflicht)"
-      description: "Link (z. B. mclo.gs) oder vollständiger Output von `/audit debug`"
+      label: "/audit debug Dump (Required)"
+      description: "Link (e.g. mclo.gs) or full output of `/audit debug`"
       placeholder: "https://mclo.gs/..."
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Schritte zur Reproduktion
-      description: Exakte Abfolge, um das Verhalten auf Paper oder Folia nachzustellen
+      label: Steps to Reproduce
+      description: Exact steps to reproduce the behavior on Paper or Folia
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Erwartetes vs. tatsächliches Verhalten
+      label: Expected vs. Actual Behavior
     validations:
       required: true
