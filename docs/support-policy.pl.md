@@ -1,6 +1,13 @@
 # Polityka wsparcia
 
-- `/audit status` — Wyświetla wersję pluginu i aktywny tryb.
-- `/audit debug` — Zwraca diagnostykę z automatycznym ukryciem sekretów, URI bazy, webhooków i adresów IP (`<REDACTED>` / `<REDACTED_IP>`).
+## Polecenia
 
-Każde zgłoszenie błędu **musi** zawierać wersję serwera, zanonimizowany wynik `/audit debug` oraz powiązane linie `[ERR-XX]`.
+- `/audit status` — Wyświetla wersję pluginu i aktywny tryb.
+- `/audit debug` — Zwraca diagnostykę z listy dozwolonych kluczy. Wszystkie sekrety, URI bazy, webhooki i adresy IP są automatycznie ukrywane (`<REDACTED>` / `<REDACTED_IP>`).
+
+## Zgłoszenia błędów
+
+Każde zgłoszenie błędu **musi** zawierać:
+1. Typ i wersję serwera (np. Paper `1.21.11` lub Folia `26.3`)
+2. Zanonimizowany wynik `/audit debug`
+3. Powiązane linie logu `[ERR-XX]`
