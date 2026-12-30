@@ -1,3 +1,15 @@
 # Audit Suite ドキュメント
 
 **Audit Suite** は **Paper** および **Folia**（`1.21+` ～ `26.x`、Java 21+）向けのフォレンジック・重複対策（Anti-Dupe）および経済監査プラグインです。NMS 不使用・テレメトリ完全ゼロ・100% オフラインで動作します。
+
+## エディション
+
+- **Lite Edition**（Modrinth / Hangar、無料）：`OBSERVE_ONLY` モード、スタック不可アイテム向け HMAC-SHA256 PDC フィンガープリント（`auditsuite:fp`）、スタック可能アイテムのフロー/残高不変性検証、ローカル H2 / PostgreSQL / MariaDB 永続化、64 MB Fail-Open WAL スプール。
+- **Pro Edition**（BuiltByBit、商用）：可逆的ソフト隔離（`/audit restore`）、コンテナ凍結（`FREEZE_HIGH_VALUE_CONTAINERS`）、Redis クロスサーバー・トライアンギュレーション、Discord Webhook アラートを追加。
+
+## クイックリンク
+
+- [インストール](installation.md)
+- [設定](configuration.md)
+- [エラーコード](error-codes.md)
+- [サポートポリシー](support-policy.md)
