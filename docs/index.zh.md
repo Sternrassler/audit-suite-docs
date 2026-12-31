@@ -17,5 +17,6 @@
 
 - [安装指南](installation.md)
 - [配置说明](configuration.md)
+- [命令与权限](commands.md)
 - [错误代码](error-codes.md)
 - [支持政策](support-policy.md)

@@ -17,5 +17,6 @@
 
 - [설치](installation.md)
 - [설정](configuration.md)
+- [명령어 및 권한](commands.md)
 - [오류 코드](error-codes.md)
 - [지원 정책](support-policy.md)

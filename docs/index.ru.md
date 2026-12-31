@@ -17,5 +17,6 @@
 
 - [Установка](installation.md)
 - [Конфигурация](configuration.md)
+- [Команды и права](commands.md)
 - [Коды ошибок](error-codes.md)
 - [Политика поддержки](support-policy.md)
