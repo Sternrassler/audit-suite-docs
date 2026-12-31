@@ -17,5 +17,6 @@
 
 - [Instalacja](installation.md)
 - [Konfiguracja](configuration.md)
+- [Komendy i uprawnienia](commands.md)
 - [Kody błędów](error-codes.md)
 - [Polityka wsparcia](support-policy.md)
